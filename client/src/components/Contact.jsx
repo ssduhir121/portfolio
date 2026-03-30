@@ -27,7 +27,7 @@ const Contact = () => {
     setLoading(true);
 
     try {
-      await axios.post('http://localhost:5000/api/contact', formData);
+      await axios.post('https://portfolio-1to6.onrender.com/api/contact', formData);
       toast.success('✨ Message sent successfully! ✨');
       setFormData({ name: '', email: '', message: '' });
     } catch (error) {
